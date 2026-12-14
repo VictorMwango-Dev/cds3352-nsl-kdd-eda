@@ -1,188 +1,109 @@
-\# CDS 3352 CAT 1: NSL-KDD Exploratory Data Analysis
+:::writing{variant="document" id="74192"}
+# CDS 3352 CAT 1: NSL-KDD Exploratory Data Analysis
 
+**Meru University of Science and Technology (MUST)**
 
+- **Course:** CDS 3352 – Data Analytics and Visualization
+- **Project:** Exploratory Data Analysis and Threat Visualization Using the NSL-KDD Dataset
+- **Student:** Victor Mwango
 
-\*\*Meru University of Science and Technology (MUST)\*\*  
+## 1. Project Overview
 
-\*\*Course:\*\* CDS 3352 – Data Analytics and Visualization  
+This project focuses on exploratory data analysis and visualization of the NSL-KDD dataset. It examines network traffic patterns to identify characteristics associated with normal and malicious network activities.
 
-\*\*Project:\*\* Exploratory Data Analysis and Threat Visualization Using the NSL-KDD Dataset
+Python data analysis and visualization techniques are applied to explore the dataset, assess data quality, identify patterns, and present findings relevant to network security.
 
+## 2. Project Report
 
+**View the complete HTML report here:**
 
-\## Project Overview
+[Open CDS 3352 NSL-KDD Analysis Report](https://victormwango-dev.github.io/cds3352-nsl-kdd-eda/CDS3352_CAT1_Mwango_Victor.html)
 
+**Access the Jupyter Notebook:**
 
+[CDS3352_CAT1_Mwango_Victor.ipynb](CDS3352_CAT1_Mwango_Victor.ipynb)
 
-This project explores the NSL-KDD dataset to identify patterns in network traffic and investigate characteristics associated with normal and malicious network activities.
+## 3. Project Objectives
 
+1. Examine the structure and characteristics of the NSL-KDD dataset.
+2. Identify missing values, duplicate records, and zero-variance features.
+3. Analyze the distribution of normal and attack traffic.
+4. Explore network protocols, services, and traffic characteristics.
+5. Investigate relationships between selected numerical features.
+6. Present findings and recommendations based on the analysis.
 
+## 4. Dataset
 
-Python data analysis and visualization techniques are used to examine the dataset, identify data quality issues, explore traffic characteristics, and communicate findings relevant to network security.
+The project uses the NSL-KDD dataset, a publicly available dataset designed for network intrusion detection research.
 
+**Dataset source:** [Mireu-Lab/NSL-KDD on Hugging Face](https://huggingface.co/datasets/Mireu-Lab/NSL-KDD)
 
+## 5. Technologies Used
 
-\## Project Deliverables
+- Python
+- Jupyter Notebook
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
 
-
-
-\- \*\*\[View the HTML Analysis Report](https://victormwango-dev.github.io/cds3352-nsl-kdd-eda/CDS3352\_CAT1\_Mwango\_Victor.html)\*\* – Read the formatted analysis report online.
-
-\- \*\*\[View the Jupyter Notebook](CDS3352\_CAT1\_Mwango\_Victor.ipynb)\*\* – Access the source code, analysis steps, and documentation.
-
-
-
-\## Objectives
-
-
-
-1\. Examine the structure and characteristics of the NSL-KDD dataset.
-
-2\. Identify missing values, duplicate records, and zero-variance features.
-
-3\. Analyze the distribution of normal and attack traffic.
-
-4\. Explore network protocols, services, and traffic characteristics.
-
-5\. Investigate relationships between selected numerical features.
-
-6\. Present findings and recommendations based on the analysis.
-
-
-
-\## Dataset
-
-
-
-The project uses the NSL-KDD dataset, a publicly available dataset developed for network intrusion detection research.
-
-
-
-\*\*Dataset source:\*\* \[Mireu-Lab/NSL-KDD – Hugging Face](https://huggingface.co/datasets/Mireu-Lab/NSL-KDD)
-
-
-
-\## Technologies Used
-
-
-
-\- Python
-
-\- Jupyter Notebook
-
-\- Pandas
-
-\- NumPy
-
-\- Matplotlib
-
-\- Seaborn
-
-\- Scikit-learn
-
-
-
-\## Project Structure
-
-
+## 6. Project Structure
 
 ```text
-
 cds3352-nsl-kdd-eda/
-
 │
-
-├── CDS3352\_CAT1\_Mwango\_Victor.ipynb
-
-├── CDS3352\_CAT1\_Mwango\_Victor.html
-
+├── CDS3352_CAT1_Mwango_Victor.ipynb
+├── CDS3352_CAT1_Mwango_Victor.html
 ├── requirements.txt
-
-├── .gitignore
-
-└── README.md
-
+├── README.md
+└── .gitignore
 ```
 
+## 7. Running the Project Locally
 
-
-\## Running the Project Locally
-
-
-
-\### 1. Clone the repository
-
-
+Clone the repository:
 
 ```bash
-
 git clone https://github.com/VictorMwango-Dev/cds3352-nsl-kdd-eda.git
+```
 
+Navigate into the project directory:
+
+```bash
 cd cds3352-nsl-kdd-eda
-
 ```
 
-
-
-\### 2. Install dependencies
-
-
+Install the required dependencies:
 
 ```bash
-
 pip install -r requirements.txt
-
 ```
 
-
-
-\### 3. Launch Jupyter Notebook
-
-
+Launch Jupyter Notebook:
 
 ```bash
-
 jupyter notebook
-
 ```
 
+Open the notebook and execute the cells to reproduce the analysis.
 
+## 8. Published Project
 
-Open `CDS3352\_CAT1\_Mwango\_Victor.ipynb` and execute the notebook cells.
+The HTML report is published through GitHub Pages:
 
+https://victormwango-dev.github.io/cds3352-nsl-kdd-eda/CDS3352_CAT1_Mwango_Victor.html
 
+## 9. Author
 
-\## Published Report
-
-
-
-The HTML report is hosted using GitHub Pages:
-
-
-
-\*\*https://victormwango-dev.github.io/cds3352-nsl-kdd-eda/\*\*
-
-
-
-\## Author
-
-
-
-\*\*Victor Mwango\*\*  
+**Victor Mwango**
 
 BSc Computer Security and Forensics  
-
 Meru University of Science and Technology (MUST)
 
+GitHub: [VictorMwango-Dev](https://github.com/VictorMwango-Dev)
 
+---
 
-GitHub: \[VictorMwango-Dev](https://github.com/VictorMwango-Dev)
-
-
-
-\---
-
-
-
-\*Academic project submitted for CDS 3352 – Data Analytics and Visualization.\*
-
+*Academic submission for CDS 3352 – Data Analytics and Visualization.*
+:::
